@@ -1,0 +1,19 @@
+﻿Name,Department,Qualification,Room No,OPD Days,Start Time,End Time,Designation,Name_Source,Department_Source,Timing_Source
+Dr. Farrah Rashid Tariq,Gynae,DGO,101,"Mon, Wed, Fri",09:00,13:00,Consultant,"REAL (public sites, unverified)",REAL (healthwire/oladoc),SAMPLE - not real
+Dr. Aisha Malik,Dermatology,,102,"Tue, Thu, Sat",10:00,14:00,,"REAL (public sites, unverified)","REAL (healthwire, UOL booklet)",SAMPLE - not real
+Assoc. Prof. Dr. Muhammad Haroon Ghous,Surgery,FRCS (Edinburgh),103,"Mon, Tue, Thu",14:00,18:00,Associate Professor,"REAL (public sites, unverified)","REAL specialty = Urology, mapped to Surgery",SAMPLE - not real
+Prof. Muhammad Mateen Amir,Eye,,104,"Mon, Wed, Sat",09:00,12:00,Professor,"REAL (public sites, unverified)","REAL (UOL booklet, Ophthalmology)",SAMPLE - not real
+Dr. Zahid,ENT,,105,"Tue, Wed, Fri",09:00,13:00,,"REAL (public sites, unverified)","REAL (research record, ENT Dept)",SAMPLE - not real
+Prof. Muhammad Azeem Mian,Surgery,,106,"Mon, Wed, Fri",10:00,14:00,Professor,"REAL (public sites, unverified)","REAL (UOL article, General/Laparoscopic Surgeon)",SAMPLE - not real
+Dr. Ghulam Dastgir,Medicine,,107,"Tue, Thu, Sat",14:00,18:00,,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Assoc. Prof. Dr. Naveed Ahmad Khan,Pediatrics,,108,"Mon, Tue, Thu",09:00,12:00,Associate Professor,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Assist. Prof. Dr. Abdul Hanan,Orthopedics,,109,"Mon, Wed, Sat",09:00,13:00,Assistant Professor,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Dr. Muhammad Sohail,Cardiology,,110,"Tue, Wed, Fri",10:00,14:00,,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Dr. Syed Muhammad Tayyab,Medicine,,111,"Mon, Wed, Fri",14:00,18:00,,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Dr. Wajiha Asif,Gynae,,112,"Tue, Thu, Sat",09:00,12:00,,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Asst. Prof. Dr. Aisha Ghias,Pediatrics,,113,"Mon, Tue, Thu",09:00,13:00,Assistant Professor,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Asst. Prof. Dr. Sanum Asif,Dermatology,,114,"Mon, Wed, Sat",10:00,14:00,Assistant Professor,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Dr. Muhammad Zayed Qamer,Cardiology,,115,"Tue, Wed, Fri",14:00,18:00,,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Dr. Zile Maryam,Eye,,116,"Mon, Wed, Fri",09:00,12:00,,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Dr. Nida Gulzar,ENT,,117,"Tue, Thu, Sat",09:00,13:00,,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real
+Prof. Dr. Mian Muhammad Arshad Mahmood,Orthopedics,,118,"Mon, Tue, Thu",10:00,14:00,Professor,"REAL (public sites, unverified)",SAMPLE,SAMPLE - not real

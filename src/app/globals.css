@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #f7faf8;
+    color: #0f172a;
+    font-family: "Inter", "Segoe UI", Tahoma, sans-serif;
+  }
+
+  html[lang="ur"] body {
+    font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Segoe UI", Tahoma, sans-serif;
+    line-height: 2.05;
+  }
+
+  html[lang="ur"] input,
+  html[lang="ur"] select,
+  html[lang="ur"] textarea,
+  html[lang="ur"] button {
+    font-family: inherit;
+  }
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+  }
+}
